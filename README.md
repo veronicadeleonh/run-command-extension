@@ -1,6 +1,6 @@
 # Run Command Hint
 
-![100% vibecoded](https://img.shields.io/badge/100%25-vibecoded-c46eff?style=flat-square&labelColor=0a0a0f)
+![AI-assisted](https://img.shields.io/badge/AI--assisted-c46eff?style=flat-square&labelColor=0a0a0f)
 
 ![Run Command Extension screenshot](assets/screenshot.png)
 
